@@ -1,0 +1,8 @@
+streamlit
+pandas
+plotly
+groq
+google-generativeai
+streamlit-option-menu
+python-dotenv
+requests
